@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header, footer{
+            background-color: #c53d3d;
+            color: white;
+            flex-shrink: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .main{
+            flex-grow: 1;
+            text-align: center;
+            margin: 5%;
+            padding: 32px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>BMail</h1>
+        <h4>Email enviado pelo JAVA.</h2>
+    </header>
+    <div class="main">
+        <p>Este é um texto enviado pelo servidor!</p>
+    </div>
+    <footer>
+        <small>
+            &copy; 2025 BMail. Todos os direitos reservados.
+        </small>
+    </footer>
+</body>
+</html>

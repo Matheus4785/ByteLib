@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.2.1</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>matheus.bcook.me</groupId>
+    <artifactId>bcook</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+    <name>BCook</name>
+    <description>Manipulação Segura de Cookies (ByteLib)</description>
+    <url>https://github.com/Matheus4785/ByteLib</url>
+
+    <licenses>
+        <license>
+            <name>Licença de Uso Controlado ByteLib (LCCB v1.0)</name>
+            <url>https://github.com/Matheus4785/ByteLib/blob/main/LICENSE.md</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>matheus</id>
+            <name>Matheus Santiago Araújo</name>
+            <email>matheusaraujo4785@gmail.com</email>
+            <organization>Matheus S.A - DEV</organization>
+            <organizationUrl>https://github.com/Matheus4785/ByteLib</organizationUrl>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:https://github.com/Matheus4785/ByteLib.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com:Matheus4785/ByteLib.git</developerConnection>
+        <url>https://github.com/Matheus4785/ByteLib</url>
+        <tag>HEAD</tag>
+    </scm>
+
+    <distributionManagement>
+        <repository>
+            <id>sonatype</id>
+            <name>Maven Central Repository</name>
+            <url>https://s01.oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+        </repository>
+        <snapshotRepository>
+            <id>sonatype-snapshots</id>
+            <url>https://s01.oss.sonatype.org/content/repositories/snapshots/</url>
+        </snapshotRepository>
+    </distributionManagement>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-autoconfigure</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-crypto</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>jakarta.servlet</groupId>
+            <artifactId>jakarta.servlet-api</artifactId>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+</project>
